@@ -1,6 +1,6 @@
 # NightyAlt - Terms of Service
 
-Version: 1.0 (3 December 2026)
+Version: 1.1 (3 December 2026)
 
 These terms apply when you use NightyAlt ("the Software"), made by nightycode ("the author"). They come
 together with the NightyAlt license (LICENSE) and the Privacy Policy (PRIVACY.md). By using the Software you
@@ -8,8 +8,8 @@ agree to them. If you do not agree, do not use the Software.
 
 ## 1. What NightyAlt is
 
-NightyAlt is a free Windows app that starts and manages several Roblox clients on one PC with accounts you
-add yourself. It is not made by, affiliated with, sponsored by or endorsed by Roblox Corporation. "Roblox"
+NightyAlt is a free app for Windows and macOS that starts and manages several Roblox clients on one computer
+with accounts you add yourself. It is not made by, affiliated with, sponsored by or endorsed by Roblox Corporation. "Roblox"
 is a trademark of Roblox Corporation.
 
 ## 2. Acceptable use
@@ -28,7 +28,7 @@ NightyAlt in. When you use NightyAlt you agree not to use it to:
 ## 3. Your accounts
 
 - You add your accounts yourself and you sign in yourself. You are responsible for your accounts, for keeping
-  your app password and your PC safe, and for everything done with your accounts through NightyAlt.
+  your app password and your computer safe, and for everything done with your accounts through NightyAlt.
 - Roblox decides on its own about moderation. You alone are responsible for any action Roblox takes against
   your accounts, including warnings, suspensions and bans. The author cannot help with or undo them.
 - Features such as multiple clients and anti-AFK can stop working or change after Roblox updates.
@@ -47,8 +47,9 @@ the law allows.
 
 ## 6. Ending
 
-You can stop using the Software at any time by uninstalling it (Settings -> About -> Uninstall, with "Delete
-the application data" ticked to remove your data). Your right to use the Software ends automatically if you
+You can stop using the Software at any time by removing it. On Windows: Settings -> About -> Uninstall, with
+"Delete the application data" ticked to remove your data. On macOS: Settings -> About -> Delete all NightyAlt
+data, then drag NightyAlt from Applications to the Trash. Your right to use the Software ends automatically if you
 break these terms or the license.
 
 ## 7. Changes to these terms

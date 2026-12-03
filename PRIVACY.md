@@ -1,14 +1,19 @@
 # NightyAlt - Privacy Policy
 
-Version: 1.0 (3 December 2026)
+Version: 1.1 (3 December 2026)
 
 This policy explains what NightyAlt ("the Software", by nightycode) does with your data. Short version:
-everything stays on your PC, and nothing is sent to the author.
+everything stays on your computer, and nothing is sent to the author.
 
 ## 1. What is stored, and where
 
-All data stays on your own PC, in `%APPDATA%\NightyAlt` (setup) or in the `NightyAltData` folder next to the
-exe (portable):
+All data stays on your own computer:
+
+- Windows: `%APPDATA%\NightyAlt` (setup) or the `NightyAltData` folder next to the exe (portable).
+- macOS: `~/Library/Application Support/NightyAlt`, plus the built-in web page's caches in
+  `~/Library/Caches/com.nighty.nightyalt` and `~/Library/WebKit/com.nighty.nightyalt`.
+
+That folder holds:
 
 - **Accounts vault** (`vault.dat`): your accounts' Roblox sign-in cookies, account details and the alert
   targets you set (ntfy topic / Discord webhook). It is encrypted with your app password (scrypt + AES-256-GCM). The password itself is never stored and cannot be
@@ -45,7 +50,7 @@ The Roblox clients that NightyAlt starts are the normal Roblox player and talk t
 The phone remote is off until you turn it on. It is served by NightyAlt itself and only accepts devices on
 private network addresses (your home network, or your own VPN such as Tailscale), unless you turn on "Allow
 outside my network" yourself. It does not use a cloud service, the author's servers or a relay. Each phone must be approved on
-the PC and gets its own token, which you can remove at any time. Cookies, passwords, backups and alert
+the computer and gets its own token, which you can remove at any time. Cookies, passwords, backups and alert
 targets are never shown on the phone.
 
 ## 5. Your control
@@ -53,9 +58,12 @@ targets are never shown on the phone.
 - Back up your data from Settings when you want; backups are encrypted with a password you choose. Other
   exports are plain files saved where you choose; keep them private.
 - Remove a paired phone in Settings -> Remote.
-- **Delete all data**: uninstall NightyAlt (Settings -> About -> Uninstall, or Windows Settings -> Apps) and
-  tick "Delete the application data". For the portable version, delete the `NightyAltData` folder. You can
-  also delete the folders listed in section 1 by hand.
+- **Delete all data**:
+  - Windows: uninstall NightyAlt (Settings -> About -> Uninstall, or Windows Settings -> Apps) and tick
+    "Delete the application data". For the portable version, delete the `NightyAltData` folder.
+  - macOS: Settings -> About -> Delete all NightyAlt data (removes the folders listed in section 1), then drag
+    NightyAlt from Applications to the Trash.
+  - You can also delete the folders listed in section 1 by hand.
 - Roblox keeps its own data about your accounts; that is covered by Roblox's privacy policy, not this one.
 
 ## 6. Children
