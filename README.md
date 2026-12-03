@@ -13,8 +13,8 @@ Go to **[Releases](../../releases/latest)** and pick one:
 
 | File | For |
 |---|---|
-| `NightyAlt-0.1.0-setup.exe` | Normal install (Start menu entry, uninstaller). Data in `%APPDATA%\NightyAlt`. |
-| `NightyAlt-0.1.0-portable.exe` | No install. Keeps its data in a `NightyAltData` folder next to the exe (USB stick friendly). |
+| `NightyAlt-<version>-setup.exe` | Normal install (Start menu entry, uninstaller). Data in `%APPDATA%\NightyAlt`. |
+| `NightyAlt-<version>-portable.exe` | No install. Keeps its data in a `NightyAltData` folder next to the exe (USB stick friendly). |
 | `signatures.json` | Signatures of both files. NightyAlt can check a download: Settings -> About -> Verify a download. |
 
 ## Install
@@ -24,7 +24,7 @@ Go to **[Releases](../../releases/latest)** and pick one:
    paid certificate. Click **More info -> Run anyway**. Only do this for files downloaded from this page.
 3. The setup shows the License, the Terms of Service and the Privacy Policy; choose "I accept" to continue. It installs for your user only (no admin rights).
 4. Start NightyAlt, read and accept the documents (each one unlocks after you scroll to its end), create an app password (it encrypts your accounts and cannot be recovered).
-5. Add your test accounts: you sign in yourself in a private Roblox window; NightyAlt never sees your password.
+5. Add your accounts: you sign in yourself in a private Roblox window; NightyAlt never sees your password.
 
 To uninstall: Windows Settings -> Apps -> NightyAlt, or NightyAlt -> Settings -> About -> Uninstall. Tick
 "Delete the application data" to remove your accounts and settings too.
